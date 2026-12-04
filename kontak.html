@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak & Lokasi - Hotel Sinar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Hotel Sinar</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="kamar.html">Tipe Kamar</a></li>
+        <li><a href="fasilitas.html">Fasilitas & Promo</a></li>
+        <li><a href="kontak.html" class="active">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Hubungi & Reservasi Kamar</h2>
+    
+    <div class="grid" style="margin-bottom: 2rem;">
+      <div class="card">
+        <div class="card-body">
+          <h3>Formulir Pemesanan</h3>
+          <form onsubmit="alert('Terima kasih! Permintaan reservasi fiktif Anda di Hotel Sinar telah dicatat.'); return false;" style="display: flex; flex-direction: column; gap: 0.8rem; margin-top: 1rem;">
+            <label>Nama Lengkap</label>
+            <input type="text" placeholder="Masukkan nama Anda" required style="padding: 0.6rem; border: 1px solid #ccc; border-radius: 4px;">
+            
+            <label>Nomor WhatsApp / Telepon</label>
+            <input type="tel" placeholder="Contoh: 08123456789" required style="padding: 0.6rem; border: 1px solid #ccc; border-radius: 4px;">
+            
+            <label>Pilih Tipe Kamar</label>
+            <select style="padding: 0.6rem; border: 1px solid #ccc; border-radius: 4px;">
+              <option>Standard Room - Rp 450.000/malam</option>
+              <option>Deluxe Room - Rp 650.000/malam</option>
+              <option>Executive Suite - Rp 1.100.000/malam</option>
+            </select>
+
+            <label>Tanggal Check-in</label>
+            <input type="date" required style="padding: 0.6rem; border: 1px solid #ccc; border-radius: 4px;">
+
+            <button type="submit" class="btn" style="border: none; cursor: pointer; margin-top: 0.5rem;">Kirim Reservasi</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Informasi Kontak & Alamat</h3>
+          <p style="margin-top: 1rem;"><strong>Alamat (Fiktif):</strong><br>Jl. Raya Sinar Nusantara No. 88, Pusat Kota, Indonesia</p>
+          <p style="margin-top: 0.8rem;"><strong>Telepon Resepsionis (Fiktif):</strong><br>(021) 555-0188</p>
+          <p style="margin-top: 0.8rem;"><strong>WhatsApp Reservasi (Fiktif):</strong><br>+62 812-0000-8899</p>
+          <p style="margin-top: 0.8rem;"><strong>Email:</strong><br>reservasi@hotelsinar-fiktif.id</p>
+          <p style="margin-top: 0.8rem;"><strong>Jam Operasional:</strong><br>Layanan Resepsionis 24 Jam (Setiap Hari)</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-body">
+        <h3>Peta Lokasi Kami</h3>
+        <p style="margin-bottom: 1rem;">Lokasi strategis di kawasan pusat kota, mudah dijangkau dari stasiun dan bandara.</p>
+               <img src="https://images.unsplash.com/photo-1596628161458-d120d7b17a03?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Kawasan Lokasi Hotel Sinar" style="width: 100%; height: 300px; object-fit: cover; border-radius: 6px;">
+
+
+        <span class="credit">Sumber peta: Unsplash (Maksym Diachenko) (Ilustrasi lokasi fiktif)</span>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Hotel Sinar. Seluruh hak cipta dilindungi.</p>
+    <p><strong>Dibuat untuk tugas mata kuliah Literasi Digital</strong></p>
+  </footer>
+
+</body>
+</html>
